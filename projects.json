@@ -1,0 +1,217 @@
+{
+  "categories": [
+    {
+      "id": "all",
+      "label": {
+        "ar": "الكل",
+        "en": "All"
+      }
+    },
+    {
+      "id": "editing",
+      "label": {
+        "ar": "مونتاج",
+        "en": "Editing"
+      }
+    },
+    {
+      "id": "color",
+      "label": {
+        "ar": "تلوين (Color Grading)",
+        "en": "Color Grading"
+      }
+    },
+    {
+      "id": "reels",
+      "label": {
+        "ar": "ريلز وإعلانات",
+        "en": "Reels & Ads"
+      }
+    },
+    {
+      "id": "commercial",
+      "label": {
+        "ar": "تجاري",
+        "en": "Commercial"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": {
+        "ar": "فيلم خيال علمي قصير — مونتاج وتلوين سينمائي (نموذج)",
+        "en": "Sci-Fi Short Film — Edit & Cinema Grade (Sample)"
+      },
+      "categories": [
+        "editing",
+        "color"
+      ],
+      "typeLabel": {
+        "ar": "مونتاج وتلوين",
+        "en": "Editing & Color"
+      },
+      "duration": "12:14",
+      "youtubeUrl": "https://youtube.com/shorts/FFq77Lcl_RA",
+      "role": {
+        "ar": "إعادة بناء إيقاع المشاهد الحوارية والأكشن، وتوحيد تدرج الألوان بين اللقطات الحية والمؤثرات البصرية (استبدل هذا النص بوصف دورك الحقيقي).",
+        "en": "Structured narrative pacing across dialogue and VFX sequences, balancing live-action plates with unified filmic color grading (replace with your project details)."
+      },
+      "result": {
+        "ar": "تماسك بصري كامل بين اللقطات وإيقاع مشدود يحافظ على انتباه المشاهد حتى النهاية.",
+        "en": "Seamless visual continuity between shots and tightened pacing designed for end-to-end viewer retention."
+      }
+    },
+    {
+      "id": "project-2",
+      "title": {
+        "ar": "إعلان أكشن داكن — Color Grading وإيقاع سريع (نموذج)",
+        "en": "Dark Action Spec — Color Grading & Fast Cut (Sample)"
+      },
+      "categories": [
+        "color",
+        "commercial"
+      ],
+      "typeLabel": {
+        "ar": "تلوين وإعلان تجاري",
+        "en": "Color & Commercial"
+      },
+      "duration": "03:35",
+      "youtubeUrl": "https://youtu.be/UXqq0ZvbOnk",
+      "role": {
+        "ar": "تصميم هوية لونية عالية التباين (Teal & Tungsten) مع ضبط الإضاءة وتصميم انتقالات سريعة متزامنة مع الصوت.",
+        "en": "Crafted a high-contrast Teal & Tungsten look, precision exposure matching, and beat-synced editorial transitions."
+      },
+      "result": {
+        "ar": "طابع بصري سينمائي بارز يرفع قيمة العلامة التجارية ويجذب الانتباه من أول ٣ ثوانٍ.",
+        "en": "Distinctive theatrical look that elevates brand perception and hooks viewers within the opening 3 seconds."
+      }
+    },
+    {
+      "id": "project-3",
+      "title": {
+        "ar": "قصة بصرية سينمائية — تلوين وتوازن إضاءة طبيعي (نموذج)",
+        "en": "Cinematic Visual Story — Naturalistic Color Grade (Sample)"
+      },
+      "categories": [
+        "color"
+      ],
+      "typeLabel": {
+        "ar": "تلوين (Color Grading)",
+        "en": "Color Grading"
+      },
+      "duration": "07:44",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WhWc3b3KhnY",
+      "role": {
+        "ar": "تدرج لوني سينمائي يحافظ على نعومة البشرة وعمق الظلال مع نقل الإحساس العاطفي للمشاهد عبر تغيّر الإضاءة.",
+        "en": "Filmic color grade preserving skin-tone fidelity and shadow roll-off while shifting mood organically across scenes."
+      },
+      "result": {
+        "ar": "لوحة لونية متزنة تعزز السرد القصصي وتمنح العمل جودة عرض سينمائية.",
+        "en": "Cohesive color palette that reinforces storytelling and delivers a theater-ready finish."
+      }
+    },
+    {
+      "id": "project-4",
+      "title": {
+        "ar": "ريلز ترويجي سريع الإيقاع — خطاف بصري وتايبوجرافي (نموذج)",
+        "en": "High-Retention Promo Reel — Hook & Motion Cut (Sample)"
+      },
+      "categories": [
+        "reels",
+        "editing"
+      ],
+      "typeLabel": {
+        "ar": "ريلز وإعلانات",
+        "en": "Reels & Ads"
+      },
+      "duration": "00:45",
+      "youtubeUrl": "https://www.youtube.com/shorts/aqz-KE-bpKQ",
+      "role": {
+        "ar": "مونتاج سريع مخصص للمنصات العمودية مع Sound Design ديناميكي وعناوين سريعة ترفع معدل الإكمال.",
+        "en": "Vertical-first retention edit featuring dynamic sound design and punchy visual pacing tailored for short-form feeds."
+      },
+      "result": {
+        "ar": "نسخة جاهزة للنشر والإعلانات الممولة بأعلى نسبة احتفاظ بالمشاهدة.",
+        "en": "Ad-ready cut engineered to maximize watch-through rate and scroll-stop performance."
+      }
+    },
+    {
+      "id": "project-5",
+      "title": {
+        "ar": "فيلم تعريفي تجاري — مونتاج سردي متكامل (نموذج)",
+        "en": "Brand Commercial Cut — Narrative Montage (Sample)"
+      },
+      "categories": [
+        "commercial",
+        "editing"
+      ],
+      "typeLabel": {
+        "ar": "تجاري ومونتاج",
+        "en": "Commercial & Edit"
+      },
+      "duration": "01:50",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Y-2HzCexAi0",
+      "role": {
+        "ar": "اختيار أفضل اللقطات وبناء القصة من الصفر، مع معالجة الصوت وتنظيف الحوارات وتجهيز النسخ النهائية للنشر.",
+        "en": "End-to-end story assembly from raw selects, dialogue cleanup, music scoring, and multi-aspect final deliverables."
+      },
+      "result": {
+        "ar": "رسالة تجارية واضحة ومباشرة في أقل من دقيقتين جاهزة لحملات الإطلاق.",
+        "en": "Clear, compelling brand message delivered under two minutes, ready for multi-platform campaign launch."
+      }
+    },
+    {
+      "id": "project-6",
+      "title": {
+        "ar": "حملة إعلانية لمنتج — ريلز وتلوين تجاري (نموذج)",
+        "en": "Product Launch Ad — Reels & Commercial Grade (Sample)"
+      },
+      "categories": [
+        "reels",
+        "commercial",
+        "color"
+      ],
+      "typeLabel": {
+        "ar": "ريلز وإعلانات",
+        "en": "Reels & Ads"
+      },
+      "duration": "00:32",
+      "youtubeUrl": "https://youtu.be/UXqq0ZvbOnk",
+      "role": {
+        "ar": "تلوين لقطات المنتج لإبراز الخامات والتفاصيل الدقيقة مع مونتاج إيقاعي سريع ومناسب للإعلانات.",
+        "en": "Precision color grading to highlight product textures alongside a sharp, conversion-focused ad edit."
+      },
+      "result": {
+        "ar": "مظهر فاخر للقطات المنتج مع نسخة سريعة الإيقاع مثالية لإعلانات السوشيال ميديا.",
+        "en": "Polished commercial look and high-energy cut optimized for paid social campaigns."
+      }
+    },
+    {
+      "id": "project-7",
+      "title": {
+        "ar": "حملة إعلانية لمنتج — ريلز وتلوين تجاري (نموذج)",
+        "en": "Product Launch Ad — Reels & Commercial Grade (Sample)"
+      },
+      "categories": [
+        "reels",
+        "commercial",
+        "color"
+      ],
+      "typeLabel": {
+        "ar": "ريلز وإعلانات",
+        "en": "Reels & Ads"
+      },
+      "duration": "00:32",
+      "youtubeUrl": "https://youtu.be/UXqq0ZvbOnk",
+      "role": {
+        "ar": "تلوين لقطات المنتج لإبراز الخامات والتفاصيل الدقيقة مع مونتاج إيقاعي سريع ومناسب للإعلانات.",
+        "en": "Precision color grading to highlight product textures alongside a sharp, conversion-focused ad edit."
+      },
+      "result": {
+        "ar": "مظهر فاخر للقطات المنتج مع نسخة سريعة الإيقاع مثالية لإعلانات السوشيال ميديا.",
+        "en": "Polished commercial look and high-energy cut optimized for paid social campaigns."
+      }
+    }
+  ]
+}
