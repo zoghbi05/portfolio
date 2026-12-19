@@ -15,14 +15,14 @@
       }
     },
     {
-      "id": "color",
+      "id": "color-grading",
       "label": {
-        "ar": "تلوين (Color Grading)",
+        "ar": "تلوين",
         "en": "Color Grading"
       }
     },
     {
-      "id": "reels",
+      "id": "reels-ads",
       "label": {
         "ar": "ريلز وإعلانات",
         "en": "Reels & Ads"
@@ -34,183 +34,798 @@
         "ar": "تجاري",
         "en": "Commercial"
       }
+    },
+    {
+      "id": "real-estate",
+      "label": {
+        "ar": "عقاري",
+        "en": "Real Estate"
+      }
+    },
+    {
+      "id": "construction",
+      "label": {
+        "ar": "بناء",
+        "en": "Construction"
+      }
+    },
+    {
+      "id": "medical",
+      "label": {
+        "ar": "طبي",
+        "en": "Medical"
+      }
+    },
+    {
+      "id": "motion-graphics",
+      "label": {
+        "ar": "موشن جرافيك",
+        "en": "Motion Graphics"
+      }
+    },
+    {
+      "id": "logo-animation",
+      "label": {
+        "ar": "لوجو أنيميشن",
+        "en": "Logo Animation"
+      }
+    },
+    {
+      "id": "short-films",
+      "label": {
+        "ar": "أفلام قصيرة",
+        "en": "Short Films"
+      }
+    },
+    {
+      "id": "podcast",
+      "label": {
+        "ar": "بودكاست",
+        "en": "Podcast"
+      }
     }
   ],
   "projects": [
     {
-      "id": "project-1",
+      "id": "F26_HL4I_Eo",
+      "youtubeUrl": "https://www.youtube.com/watch?v=F26_HL4I_Eo",
+      "duration": "1:01",
+      "categories": ["medical", "reels-ads"],
       "title": {
-        "ar": "فيلم خيال علمي قصير — مونتاج وتلوين سينمائي (نموذج)",
-        "en": "Sci-Fi Short Film — Edit & Cinema Grade (Sample)"
+        "ar": "د. محمد — ريل طبي (01)",
+        "en": "Dr. Mohamed — Medical Reel 01"
       },
-      "categories": [
-        "editing",
-        "color"
-      ],
-      "typeLabel": {
-        "ar": "مونتاج وتلوين",
-        "en": "Editing & Color"
-      },
-      "duration": "12:14",
-      "youtubeUrl": "https://youtube.com/shorts/FFq77Lcl_RA",
-      "role": {
-        "ar": "إعادة بناء إيقاع المشاهد الحوارية والأكشن، وتوحيد تدرج الألوان بين اللقطات الحية والمؤثرات البصرية (استبدل هذا النص بوصف دورك الحقيقي).",
-        "en": "Structured narrative pacing across dialogue and VFX sequences, balancing live-action plates with unified filmic color grading (replace with your project details)."
-      },
-      "result": {
-        "ar": "تماسك بصري كامل بين اللقطات وإيقاع مشدود يحافظ على انتباه المشاهد حتى النهاية.",
-        "en": "Seamless visual continuity between shots and tightened pacing designed for end-to-end viewer retention."
+      "description": {
+        "ar": "مونتاج وإيقاع بصري لريل طبي توعوي قصير جاهز للنشر على السوشيال ميديا.",
+        "en": "Pacing and clean video editing for an educational medical reel."
       }
     },
     {
-      "id": "project-2",
+      "id": "swT3yw3V2w0",
+      "youtubeUrl": "https://www.youtube.com/watch?v=swT3yw3V2w0",
+      "duration": "2:08",
+      "categories": ["medical", "reels-ads"],
       "title": {
-        "ar": "إعلان أكشن داكن — Color Grading وإيقاع سريع (نموذج)",
-        "en": "Dark Action Spec — Color Grading & Fast Cut (Sample)"
+        "ar": "د. محمد — ريل طبي (08)",
+        "en": "Dr. Mohamed — Medical Reel 08"
       },
-      "categories": [
-        "color",
-        "commercial"
-      ],
-      "typeLabel": {
-        "ar": "تلوين وإعلان تجاري",
-        "en": "Color & Commercial"
-      },
-      "duration": "03:35",
-      "youtubeUrl": "https://youtu.be/UXqq0ZvbOnk",
-      "role": {
-        "ar": "تصميم هوية لونية عالية التباين (Teal & Tungsten) مع ضبط الإضاءة وتصميم انتقالات سريعة متزامنة مع الصوت.",
-        "en": "Crafted a high-contrast Teal & Tungsten look, precision exposure matching, and beat-synced editorial transitions."
-      },
-      "result": {
-        "ar": "طابع بصري سينمائي بارز يرفع قيمة العلامة التجارية ويجذب الانتباه من أول ٣ ثوانٍ.",
-        "en": "Distinctive theatrical look that elevates brand perception and hooks viewers within the opening 3 seconds."
+      "description": {
+        "ar": "مونتاج محتوى طبي طويل نسبيًا مع الحفاظ على شد انتباه المشاهد ووضوح المعلومة.",
+        "en": "Structured edit for a longer medical reel keeping clarity and viewer retention."
       }
     },
     {
-      "id": "project-3",
+      "id": "R8sdo3J24t0",
+      "youtubeUrl": "https://www.youtube.com/watch?v=R8sdo3J24t0",
+      "duration": "0:27",
+      "categories": ["medical", "reels-ads"],
       "title": {
-        "ar": "قصة بصرية سينمائية — تلوين وتوازن إضاءة طبيعي (نموذج)",
-        "en": "Cinematic Visual Story — Naturalistic Color Grade (Sample)"
+        "ar": "د. أحمد — ريل طبي (10)",
+        "en": "Dr. Ahmed — Medical Reel 10"
       },
-      "categories": [
-        "color"
-      ],
-      "typeLabel": {
-        "ar": "تلوين (Color Grading)",
-        "en": "Color Grading"
-      },
-      "duration": "07:44",
-      "youtubeUrl": "https://www.youtube.com/watch?v=WhWc3b3KhnY",
-      "role": {
-        "ar": "تدرج لوني سينمائي يحافظ على نعومة البشرة وعمق الظلال مع نقل الإحساس العاطفي للمشاهد عبر تغيّر الإضاءة.",
-        "en": "Filmic color grade preserving skin-tone fidelity and shadow roll-off while shifting mood organically across scenes."
-      },
-      "result": {
-        "ar": "لوحة لونية متزنة تعزز السرد القصصي وتمنح العمل جودة عرض سينمائية.",
-        "en": "Cohesive color palette that reinforces storytelling and delivers a theater-ready finish."
+      "description": {
+        "ar": "ريل طبي سريع الإيقاع مع معالجة بصرية وصوتية واضحة.",
+        "en": "Fast-paced medical reel with polished audio and visual clarity."
       }
     },
     {
-      "id": "project-4",
+      "id": "UsVuyLLkG8Y",
+      "youtubeUrl": "https://www.youtube.com/watch?v=UsVuyLLkG8Y",
+      "duration": "0:56",
+      "categories": ["medical", "reels-ads"],
       "title": {
-        "ar": "ريلز ترويجي سريع الإيقاع — خطاف بصري وتايبوجرافي (نموذج)",
-        "en": "High-Retention Promo Reel — Hook & Motion Cut (Sample)"
+        "ar": "د. أحمد — ريل طبي (01)",
+        "en": "Dr. Ahmed — Medical Reel 01"
       },
-      "categories": [
-        "reels",
-        "editing"
-      ],
-      "typeLabel": {
-        "ar": "ريلز وإعلانات",
-        "en": "Reels & Ads"
-      },
-      "duration": "00:45",
-      "youtubeUrl": "https://www.youtube.com/shorts/aqz-KE-bpKQ",
-      "role": {
-        "ar": "مونتاج سريع مخصص للمنصات العمودية مع Sound Design ديناميكي وعناوين سريعة ترفع معدل الإكمال.",
-        "en": "Vertical-first retention edit featuring dynamic sound design and punchy visual pacing tailored for short-form feeds."
-      },
-      "result": {
-        "ar": "نسخة جاهزة للنشر والإعلانات الممولة بأعلى نسبة احتفاظ بالمشاهدة.",
-        "en": "Ad-ready cut engineered to maximize watch-through rate and scroll-stop performance."
+      "description": {
+        "ar": "مونتاج ريل طبي احترافي يبرز المعلومة الطبية بأسلوب مبسط وجذاب.",
+        "en": "Professional medical reel edit presenting clear and engaging health content."
       }
     },
     {
-      "id": "project-5",
+      "id": "WIOAhxR9fEI",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WIOAhxR9fEI",
+      "duration": "0:56",
+      "categories": ["medical", "reels-ads"],
       "title": {
-        "ar": "فيلم تعريفي تجاري — مونتاج سردي متكامل (نموذج)",
-        "en": "Brand Commercial Cut — Narrative Montage (Sample)"
+        "ar": "د. أحمد — ريل طبي (01 - نسخة ب)",
+        "en": "Dr. Ahmed — Medical Reel 01 (vB)"
       },
-      "categories": [
-        "commercial",
-        "editing"
-      ],
-      "typeLabel": {
-        "ar": "تجاري ومونتاج",
-        "en": "Commercial & Edit"
-      },
-      "duration": "01:50",
-      "youtubeUrl": "https://www.youtube.com/watch?v=Y-2HzCexAi0",
-      "role": {
-        "ar": "اختيار أفضل اللقطات وبناء القصة من الصفر، مع معالجة الصوت وتنظيف الحوارات وتجهيز النسخ النهائية للنشر.",
-        "en": "End-to-end story assembly from raw selects, dialogue cleanup, music scoring, and multi-aspect final deliverables."
-      },
-      "result": {
-        "ar": "رسالة تجارية واضحة ومباشرة في أقل من دقيقتين جاهزة لحملات الإطلاق.",
-        "en": "Clear, compelling brand message delivered under two minutes, ready for multi-platform campaign launch."
+      "description": {
+        "ar": "نسخة إضافية لمونتاج ريل طبي بنفس المدة بأسلوب عرض متماسك.",
+        "en": "Alternate edit version of the medical reel with clean pacing."
       }
     },
     {
-      "id": "project-6",
+      "id": "swgMjfnpJKk",
+      "youtubeUrl": "https://www.youtube.com/watch?v=swgMjfnpJKk",
+      "duration": "0:30",
+      "categories": ["medical", "reels-ads"],
       "title": {
-        "ar": "حملة إعلانية لمنتج — ريلز وتلوين تجاري (نموذج)",
-        "en": "Product Launch Ad — Reels & Commercial Grade (Sample)"
+        "ar": "د. أحمد — ريل طبي (06)",
+        "en": "Dr. Ahmed — Medical Reel 06"
       },
-      "categories": [
-        "reels",
-        "commercial",
-        "color"
-      ],
-      "typeLabel": {
-        "ar": "ريلز وإعلانات",
-        "en": "Reels & Ads"
-      },
-      "duration": "00:32",
-      "youtubeUrl": "https://youtu.be/UXqq0ZvbOnk",
-      "role": {
-        "ar": "تلوين لقطات المنتج لإبراز الخامات والتفاصيل الدقيقة مع مونتاج إيقاعي سريع ومناسب للإعلانات.",
-        "en": "Precision color grading to highlight product textures alongside a sharp, conversion-focused ad edit."
-      },
-      "result": {
-        "ar": "مظهر فاخر للقطات المنتج مع نسخة سريعة الإيقاع مثالية لإعلانات السوشيال ميديا.",
-        "en": "Polished commercial look and high-energy cut optimized for paid social campaigns."
+      "description": {
+        "ar": "مونتاج ريل طبي قصير مناسب لحملات السوشيال ميديا والتفاعل السريع.",
+        "en": "Short medical reel tailored for social media engagement."
       }
     },
     {
-      "id": "project-7",
+      "id": "WNOC6sAtLnk",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WNOC6sAtLnk",
+      "duration": "0:29",
+      "categories": ["medical", "reels-ads"],
       "title": {
-        "ar": "حملة إعلانية لمنتج — ريلز وتلوين تجاري (نموذج)",
-        "en": "Product Launch Ad — Reels & Commercial Grade (Sample)"
+        "ar": "د. بيشوي — ريل طبي (06)",
+        "en": "Dr. Beshoy — Medical Reel 06"
       },
-      "categories": [
-        "reels",
-        "commercial",
-        "color"
-      ],
-      "typeLabel": {
-        "ar": "ريلز وإعلانات",
-        "en": "Reels & Ads"
+      "description": {
+        "ar": "مونتاج وتنسيق ريل طبي بإيقاع سريع وهوية بصرية نضيفة.",
+        "en": "Clean, fast-paced edit for a medical awareness reel."
+      }
+    },
+    {
+      "id": "h-z0M-v9r6M",
+      "youtubeUrl": "https://www.youtube.com/watch?v=h-z0M-v9r6M",
+      "duration": "0:17",
+      "categories": ["medical", "reels-ads"],
+      "title": {
+        "ar": "د. بيشوي — ريل طبي (07)",
+        "en": "Dr. Beshoy — Medical Reel 07"
       },
-      "duration": "00:32",
-      "youtubeUrl": "https://youtu.be/UXqq0ZvbOnk",
-      "role": {
-        "ar": "تلوين لقطات المنتج لإبراز الخامات والتفاصيل الدقيقة مع مونتاج إيقاعي سريع ومناسب للإعلانات.",
-        "en": "Precision color grading to highlight product textures alongside a sharp, conversion-focused ad edit."
+      "description": {
+        "ar": "ريل طبي مكثّف (17 ثانية) مصمم لجذب الانتباه من أول ثانية.",
+        "en": "Punchy 17-second medical reel built for instant attention."
+      }
+    },
+    {
+      "id": "yvHEPtzToB4",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yvHEPtzToB4",
+      "duration": "0:28",
+      "categories": ["medical", "motion-graphics"],
+      "title": {
+        "ar": "صن ميد (Sunmed) — موشن طبي",
+        "en": "Sunmed — Medical Motion"
       },
-      "result": {
-        "ar": "مظهر فاخر للقطات المنتج مع نسخة سريعة الإيقاع مثالية لإعلانات السوشيال ميديا.",
-        "en": "Polished commercial look and high-energy cut optimized for paid social campaigns."
+      "description": {
+        "ar": "فيديو موشن جرافيك طبي يبسّط عرض الخدمة أو المنتج بصريًا.",
+        "en": "Medical motion graphics piece highlighting key messaging clearly."
+      }
+    },
+    {
+      "id": "Tw6c40Px1LU",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Tw6c40Px1LU",
+      "duration": "0:25",
+      "categories": ["construction", "reels-ads"],
+      "title": {
+        "ar": "ريل إنشائي ومقاولات (01)",
+        "en": "Construction Reel 01"
+      },
+      "description": {
+        "ar": "مونتاج وتقطيع ديناميكي لتوثيق موقع ومشروع إنشائي.",
+        "en": "Dynamic edit showcasing an active construction project."
+      }
+    },
+    {
+      "id": "vDGQdJxvSYw",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vDGQdJxvSYw",
+      "duration": "0:14",
+      "categories": ["construction", "reels-ads"],
+      "title": {
+        "ar": "ريل إنشائي ومقاولات (02)",
+        "en": "Construction Reel 02"
+      },
+      "description": {
+        "ar": "ريل قصير سريع يبرز تفاصيل التنفيذ والتشطيب الإنشائي.",
+        "en": "Short construction reel highlighting progress and detail."
+      }
+    },
+    {
+      "id": "-Kf1sIuARxA",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-Kf1sIuARxA",
+      "duration": "1:15",
+      "categories": ["construction", "editing"],
+      "title": {
+        "ar": "مسارات هندسية (v06)",
+        "en": "Engineering Tracks (v06)"
+      },
+      "description": {
+        "ar": "مونتاج عرض هندسي/إنشائي متكامل بإيقاع احترافي ووضوح بصري.",
+        "en": "Full engineering showcase edit with crisp visual storytelling."
+      }
+    },
+    {
+      "id": "7TmnFOr8MXY",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7TmnFOr8MXY",
+      "duration": "1:14",
+      "categories": ["construction", "editing"],
+      "title": {
+        "ar": "مسارات هندسية (v02)",
+        "en": "Engineering Tracks (v02)"
+      },
+      "description": {
+        "ar": "مونتاج مشروع هندسي يستعرض المراحل والنتائج بشكل مرتب.",
+        "en": "Structured engineering project edit presenting workflow and outcome."
+      }
+    },
+    {
+      "id": "MgSU6mfG9qI",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MgSU6mfG9qI",
+      "duration": "0:41",
+      "categories": ["construction", "commercial"],
+      "title": {
+        "ar": "إيجي مولد (Egymold) — برومو",
+        "en": "Egymold — Promo Edit"
+      },
+      "description": {
+        "ar": "مونتاج برومو صناعي/تجاري يعرض الهوية والقدرات الإنتاجية للعلامة.",
+        "en": "Industrial commercial promo edit showcasing brand capabilities."
+      }
+    },
+    {
+      "id": "OzzxQqpK85o",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OzzxQqpK85o",
+      "duration": "0:44",
+      "categories": ["commercial", "editing"],
+      "title": {
+        "ar": "ليبيان موتورز — برومو",
+        "en": "Libyan Motors — Promo"
+      },
+      "description": {
+        "ar": "مونتاج برومو تجاري بروح ديناميكية يبرز العلامة التجارية والمنتجات.",
+        "en": "High-energy commercial promo edit for Libyan Motors."
+      }
+    },
+    {
+      "id": "c8BviFvGCI4",
+      "youtubeUrl": "https://www.youtube.com/watch?v=c8BviFvGCI4",
+      "duration": "0:50",
+      "categories": ["commercial", "editing"],
+      "title": {
+        "ar": "مانول (MANNOL) — إعلان ومونتاج",
+        "en": "MANNOL — Commercial Edit"
+      },
+      "description": {
+        "ar": "مونتاج إعلان تجاري متكامل يجمع بين سرعة الإيقاع وإبراز المنتج.",
+        "en": "Complete commercial edit focused on pacing and product impact."
+      }
+    },
+    {
+      "id": "S6zcrf2dn04",
+      "youtubeUrl": "https://www.youtube.com/watch?v=S6zcrf2dn04",
+      "duration": "0:42",
+      "categories": ["commercial", "editing"],
+      "title": {
+        "ar": "مانول (MANNOL) — كشف المنتج",
+        "en": "MANNOL — Product Reveal"
+      },
+      "description": {
+        "ar": "مونتاج تشويقي لكشف المنتج مع انتقالات بصرية قوية.",
+        "en": "Teaser product reveal edit with sharp visual transitions."
+      }
+    },
+    {
+      "id": "z1ecLLGzvrc",
+      "youtubeUrl": "https://www.youtube.com/watch?v=z1ecLLGzvrc",
+      "duration": "0:14",
+      "categories": ["commercial", "reels-ads"],
+      "title": {
+        "ar": "مانول (MANNOL) — ريل إعلاني",
+        "en": "MANNOL — Ad Reel"
+      },
+      "description": {
+        "ar": "ريل إعلاني قصير ومكثف مصمم لجذب الانتباه السريع على المنصات.",
+        "en": "Short commercial ad reel built for rapid social engagement."
+      }
+    },
+    {
+      "id": "C2iw7g_y_SE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=C2iw7g_y_SE",
+      "duration": "0:24",
+      "categories": ["commercial", "reels-ads"],
+      "title": {
+        "ar": "مانول (MANNOL) — ريل (05)",
+        "en": "MANNOL — Reel 05"
+      },
+      "description": {
+        "ar": "مونتاج ريل تجاري ضمن سلسلة حملات العلامة التجارية.",
+        "en": "Commercial social reel edit for brand campaign series."
+      }
+    },
+    {
+      "id": "DXmbF5-N-wE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DXmbF5-N-wE",
+      "duration": "0:19",
+      "categories": ["commercial", "reels-ads"],
+      "title": {
+        "ar": "مانول (MANNOL) — ريل (02)",
+        "en": "MANNOL — Reel 02"
+      },
+      "description": {
+        "ar": "ريل تجاري بإيقاع حديث وتأكيد بصري على المنتج.",
+        "en": "Modern-paced commercial reel spotlighting the product."
+      }
+    },
+    {
+      "id": "oTLACRrMn2o",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oTLACRrMn2o",
+      "duration": "0:23",
+      "categories": ["commercial", "reels-ads"],
+      "title": {
+        "ar": "مانول (MANNOL) — ريل (04)",
+        "en": "MANNOL — Reel 04"
+      },
+      "description": {
+        "ar": "مونتاج ريل ترويجي سريع مهيّأ للنشر على إنستجرام وريلز.",
+        "en": "Promo reel edit optimized for Instagram and short-form feeds."
+      }
+    },
+    {
+      "id": "yVd0IFmZSHc",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yVd0IFmZSHc",
+      "duration": "0:08",
+      "categories": ["commercial", "motion-graphics"],
+      "title": {
+        "ar": "بندولين — فيديو إعلاني قصير",
+        "en": "Pendoleen — Short Promo"
+      },
+      "description": {
+        "ar": "فيديو قصير سريع الإيقاع لإبراز هوية المنتج.",
+        "en": "Crisp 8-second product promo visual."
+      }
+    },
+    {
+      "id": "JQTZOwM05Q4",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JQTZOwM05Q4",
+      "duration": "0:12",
+      "categories": ["color-grading", "reels-ads"],
+      "title": {
+        "ar": "محسن — ريل تلوين سينمائي",
+        "en": "Mohsen — Color Grading Reel"
+      },
+      "description": {
+        "ar": "تلوين سينمائي ومعالجة لونية ترفع التباين والعمق البصري في اللقطات.",
+        "en": "Cinematic color grading showcase enhancing mood and depth."
+      }
+    },
+    {
+      "id": "bOHthOEI-os",
+      "youtubeUrl": "https://www.youtube.com/watch?v=bOHthOEI-os",
+      "duration": "0:56",
+      "categories": ["color-grading", "short-films"],
+      "title": {
+        "ar": "سينما وتلوين — V04",
+        "en": "Might Cinema — V04"
+      },
+      "description": {
+        "ar": "مونتاج وتلوين بطابع سينمائي يركّز على الأجواء البصرية والإيقاع.",
+        "en": "Cinematic edit and color grade focused on atmosphere and pacing."
+      }
+    },
+    {
+      "id": "6QFS4kI_NUE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6QFS4kI_NUE",
+      "duration": "0:06",
+      "categories": ["motion-graphics"],
+      "title": {
+        "ar": "مؤثرات جزيئات (Particular)",
+        "en": "Particular FX Showcase"
+      },
+      "description": {
+        "ar": "تجربة موشن جرافيك ومؤثرات جزيئات سريعة.",
+        "en": "Short particle effects and motion graphics study."
+      }
+    },
+    {
+      "id": "ulQLGGHDgtM",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ulQLGGHDgtM",
+      "duration": "0:13",
+      "categories": ["motion-graphics"],
+      "title": {
+        "ar": "الإبداع — موشن جرافيك",
+        "en": "Creativity — Motion Piece"
+      },
+      "description": {
+        "ar": "تحريك جرافيكي يبرز فكرة الإبداع بأسلوب بصري حديث.",
+        "en": "Short motion graphics piece celebrating creative flow."
+      }
+    },
+    {
+      "id": "jVthsrR0aZs",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jVthsrR0aZs",
+      "duration": "0:37",
+      "categories": ["motion-graphics"],
+      "title": {
+        "ar": "توعية وموشن جرافيك (Corona)",
+        "en": "Corona — Motion Explainer"
+      },
+      "description": {
+        "ar": "فيديو موشن جرافيك توعوي يبسّط الرسالة في 37 ثانية.",
+        "en": "Animated awareness explainer delivering clear visual messaging."
+      }
+    },
+    {
+      "id": "vCUZAR0L36Q",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vCUZAR0L36Q",
+      "duration": "0:11",
+      "categories": ["motion-graphics"],
+      "title": {
+        "ar": "تحريك شخصية (Loop)",
+        "en": "Character Loop Animation"
+      },
+      "description": {
+        "ar": "تحريك شخصية متكرر (Loop) بسلاسة وتناسق حركي.",
+        "en": "Seamless looping character animation piece."
+      }
+    },
+    {
+      "id": "iUKnge4ft3c",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iUKnge4ft3c",
+      "duration": "0:10",
+      "categories": ["motion-graphics"],
+      "title": {
+        "ar": "موشن جرافيك — بكتيريا",
+        "en": "Bacteria — Motion Visual"
+      },
+      "description": {
+        "ar": "مشهد موشن جرافيك علمي/توضيحي قصير.",
+        "en": "Short illustrative motion graphics sequence."
+      }
+    },
+    {
+      "id": "acyYy7V_jb0",
+      "youtubeUrl": "https://www.youtube.com/watch?v=acyYy7V_jb0",
+      "duration": "0:11",
+      "categories": ["motion-graphics"],
+      "title": {
+        "ar": "تحريك أشكال معقدة",
+        "en": "Complex Shape Animation"
+      },
+      "description": {
+        "ar": "استعراض تحريك أشكال هندسية متداخلة وانتقالات ناعمة.",
+        "en": "Dynamic animation study featuring layered geometric shapes."
+      }
+    },
+    {
+      "id": "zVirnenJ3Y4",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zVirnenJ3Y4",
+      "duration": "0:59",
+      "categories": ["motion-graphics", "reels-ads"],
+      "title": {
+        "ar": "أقوال مأثورة — موشن تايبوجرافي",
+        "en": "Quotes — Motion Typography"
+      },
+      "description": {
+        "ar": "تحريك نصوص وتايبوجرافي متزامن مع الإيقاع لعرض أقوال مأثورة.",
+        "en": "Rhythmic kinetic typography video presenting curated quotes."
+      }
+    },
+    {
+      "id": "HtJCM4Tb0Dc",
+      "youtubeUrl": "https://www.youtube.com/watch?v=HtJCM4Tb0Dc",
+      "duration": "0:06",
+      "categories": ["logo-animation"],
+      "title": {
+        "ar": "إنترو ولوجو أنيميشن — الزغبي",
+        "en": "Elzoghbi — Logo Intro"
+      },
+      "description": {
+        "ar": "افتتاحية لوجو أنيميشن سريعة ومميزة للهوية الشخصية.",
+        "en": "Clean personal brand logo animation intro."
+      }
+    },
+    {
+      "id": "0e7mKVqsPHk",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0e7mKVqsPHk",
+      "duration": "0:07",
+      "categories": ["logo-animation"],
+      "title": {
+        "ar": "فينشي (Vinchi) — لوجو 03",
+        "en": "Vinchi — Logo Opener 03"
+      },
+      "description": {
+        "ar": "افتتاحية لوجو أنيميشن قصيرة بأسلوب بصري أنيق.",
+        "en": "Short branded logo opener animation (version 03)."
+      }
+    },
+    {
+      "id": "4ynzLurrnUY",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4ynzLurrnUY",
+      "duration": "0:05",
+      "categories": ["logo-animation"],
+      "title": {
+        "ar": "فينشي (Vinchi) — لوجو 02",
+        "en": "Vinchi — Logo Opener 02"
+      },
+      "description": {
+        "ar": "نسخة افتتاحية لوجو أنيميشن سريعة (5 ثوانٍ).",
+        "en": "Snappy 5-second logo opener animation (version 02)."
+      }
+    },
+    {
+      "id": "Zvz7Q99SXOc",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Zvz7Q99SXOc",
+      "duration": "0:05",
+      "categories": ["logo-animation"],
+      "title": {
+        "ar": "أون مصر — بمبر قصير",
+        "en": "On Masr — Short Bumper"
+      },
+      "description": {
+        "ar": "بمبر ولوجو أنيميشن قصير مناسب للفواصل والافتتاحيات.",
+        "en": "Quick branded bumper and logo animation."
+      }
+    },
+    {
+      "id": "7ZbEhLkwrhQ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7ZbEhLkwrhQ",
+      "duration": "1:07",
+      "categories": ["reels-ads", "commercial"],
+      "title": {
+        "ar": "ريل إعلاني (01)",
+        "en": "Ad Reel 01"
+      },
+      "description": {
+        "ar": "مونتاج ريل إعلاني متكامل يركز على شد الانتباه وتحفيز الإجراء.",
+        "en": "Complete ad reel edit designed for high viewer retention."
+      }
+    },
+    {
+      "id": "AsWLPo0hvzU",
+      "youtubeUrl": "https://www.youtube.com/watch?v=AsWLPo0hvzU",
+      "duration": "0:43",
+      "categories": ["reels-ads", "editing"],
+      "title": {
+        "ar": "كواليس ومونتاج إعلان",
+        "en": "Ad Making Edit"
+      },
+      "description": {
+        "ar": "مونتاج سريع يستعرض مراحل تنفيذ وتصوير إعلان تجاري.",
+        "en": "Fast-paced behind-the-scenes commercial making edit."
+      }
+    },
+    {
+      "id": "AM0_fw6gE9w",
+      "youtubeUrl": "https://www.youtube.com/watch?v=AM0_fw6gE9w",
+      "duration": "0:15",
+      "categories": ["reels-ads", "editing"],
+      "title": {
+        "ar": "شهابي — ريل (06)",
+        "en": "Shihaby — Reel 06"
+      },
+      "description": {
+        "ar": "ريل سريع الإيقاع مع انتقالات ناعمة مناسب لمنصات التواصل.",
+        "en": "Crisp social reel edit with smooth transitions."
+      }
+    },
+    {
+      "id": "E_FqpKrlC5I",
+      "youtubeUrl": "https://www.youtube.com/watch?v=E_FqpKrlC5I",
+      "duration": "0:12",
+      "categories": ["reels-ads", "editing"],
+      "title": {
+        "ar": "شهابي — ريل (01)",
+        "en": "Shihaby — Reel 01"
+      },
+      "description": {
+        "ar": "مونتاج ريل قصير (12 ثانية) لإبراز الرسالة بأقصى سرعة.",
+        "en": "Compact 12-second reel built for quick impact."
+      }
+    },
+    {
+      "id": "Y21IiM5YvSU",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Y21IiM5YvSU",
+      "duration": "0:16",
+      "categories": ["reels-ads", "editing"],
+      "title": {
+        "ar": "شهابي — ريل (02)",
+        "en": "Shihaby — Reel 02"
+      },
+      "description": {
+        "ar": "مونتاج وتقطيع حيوي لريل سوشيال ميديا.",
+        "en": "Dynamic short-form reel edit for social media."
+      }
+    },
+    {
+      "id": "ZH4-oQewoz0",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZH4-oQewoz0",
+      "duration": "0:29",
+      "categories": ["reels-ads", "commercial"],
+      "title": {
+        "ar": "سعودي تاكت — ريل (01)",
+        "en": "Saudi Tact — Reel 01"
+      },
+      "description": {
+        "ar": "مونتاج ريل إعلاني مهيّأ لجمهور السوشيال ميديا في السوق السعودي.",
+        "en": "Social ad reel edit tailored for Saudi audience feeds."
+      }
+    },
+    {
+      "id": "fY0UR37RYLg",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fY0UR37RYLg",
+      "duration": "2:37",
+      "categories": ["reels-ads", "editing"],
+      "title": {
+        "ar": "ريل HTH (11)",
+        "en": "HTH Reel 11"
+      },
+      "description": {
+        "ar": "مونتاج فيديو متكامل بإيقاع مشدود وبناء بصري متدرج.",
+        "en": "Extended reel edit combining storytelling and steady pacing."
+      }
+    },
+    {
+      "id": "FfGcSn8LsC0",
+      "youtubeUrl": "https://www.youtube.com/watch?v=FfGcSn8LsC0",
+      "duration": "0:26",
+      "categories": ["reels-ads", "editing"],
+      "title": {
+        "ar": "تقى — ريل مونتاج",
+        "en": "Toqa — Reel Edit"
+      },
+      "description": {
+        "ar": "مونتاج ريل قصير بسرد بصري سلس ومناسب للنشر الرقمي.",
+        "en": "Smooth short-form reel edit tailored for social platforms."
+      }
+    },
+    {
+      "id": "5r-vkc0MGGk",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5r-vkc0MGGk",
+      "duration": "0:16",
+      "categories": ["reels-ads", "editing"],
+      "title": {
+        "ar": "ريل إبداعي (01)",
+        "en": "Creative Reel 01"
+      },
+      "description": {
+        "ar": "ريل مونتاج سريع مع تقطيع متناغم مع الإيقاع.",
+        "en": "Rhythm-synced creative reel edit."
+      }
+    },
+    {
+      "id": "19-9DtSr6NU",
+      "youtubeUrl": "https://www.youtube.com/watch?v=19-9DtSr6NU",
+      "duration": "0:17",
+      "categories": ["reels-ads", "editing"],
+      "title": {
+        "ar": "ريل إبداعي (02)",
+        "en": "Creative Reel 02"
+      },
+      "description": {
+        "ar": "ريل بصري قصير يركّز على سرعة الانتقالات ونظافة الصورة.",
+        "en": "Clean 17-second creative reel edit."
+      }
+    },
+    {
+      "id": "IreIm_iOO5s",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IreIm_iOO5s",
+      "duration": "0:17",
+      "categories": ["reels-ads", "editing"],
+      "title": {
+        "ar": "ريل إبداعي (07)",
+        "en": "Creative Reel 07"
+      },
+      "description": {
+        "ar": "مونتاج ريل ديناميكي مع معالجة بصرية سريعة.",
+        "en": "Dynamic short reel edit with crisp pacing."
+      }
+    },
+    {
+      "id": "3jGM4cHc1is",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3jGM4cHc1is",
+      "duration": "1:00",
+      "categories": ["reels-ads", "editing"],
+      "title": {
+        "ar": "مونتاج سوشيال (01)",
+        "en": "Social Edit 01"
+      },
+      "description": {
+        "ar": "مونتاج فيديو لمدة دقيقة جاهز لمنصات التواصل الاجتماعي.",
+        "en": "One-minute social media video edit."
+      }
+    },
+    {
+      "id": "mxhJZanGr1o",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mxhJZanGr1o",
+      "duration": "1:53",
+      "categories": ["editing"],
+      "title": {
+        "ar": "مونتاج فيديو (02)",
+        "en": "Video Edit 02"
+      },
+      "description": {
+        "ar": "مونتاج فيديو متكامل بتدفق بصري واضح وبناء سردي منظم.",
+        "en": "Complete video edit featuring clean narrative flow."
+      }
+    },
+    {
+      "id": "PhyDO8rXc3A",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PhyDO8rXc3A",
+      "duration": "0:06",
+      "categories": ["editing"],
+      "title": {
+        "ar": "لقطة مونتاج قصيرة (9g3)",
+        "en": "Short Cut 9g3"
+      },
+      "description": {
+        "ar": "تجربة مونتاج وحركة بصرية قصيرة (6 ثوانٍ).",
+        "en": "Quick 6-second visual editing cut."
+      }
+    },
+    {
+      "id": "bx0Tcr5PyXE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=bx0Tcr5PyXE",
+      "duration": "0:08",
+      "categories": ["editing"],
+      "title": {
+        "ar": "مقطع مونتاج قصير (1080p)",
+        "en": "Short Visual Cut 1080p"
+      },
+      "description": {
+        "ar": "مقطع بصري عالي الدقة (Full HD) جاهز للاستخدام في العروض.",
+        "en": "Full HD short visual editing clip."
+      }
+    },
+    {
+      "id": "Xkw-Q9Xuj6o",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Xkw-Q9Xuj6o",
+      "duration": "0:08",
+      "categories": ["editing"],
+      "title": {
+        "ar": "معاينة سطح مكتب قصيرة",
+        "en": "Desktop Motion Cut"
+      },
+      "description": {
+        "ar": "مقطع عرض بصري قصير لسطح المكتب والواجهة.",
+        "en": "Short desktop visual preview edit."
+      }
+    },
+    {
+      "id": "Dq34nnFDHQM",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Dq34nnFDHQM",
+      "duration": "0:08",
+      "categories": ["editing"],
+      "title": {
+        "ar": "مونتاج قصير (v04 - أ)",
+        "en": "Short Cut v04 (A)"
+      },
+      "description": {
+        "ar": "مقطع مونتاج تجاري/إبداعي قصير (نسخة أ).",
+        "en": "Short creative editing cut (Version A)."
+      }
+    },
+    {
+      "id": "vf50ZRWEDrU",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vf50ZRWEDrU",
+      "duration": "0:08",
+      "categories": ["editing"],
+      "title": {
+        "ar": "مونتاج قصير (v04 - ب)",
+        "en": "Short Cut v04 (B)"
+      },
+      "description": {
+        "ar": "مقطع مونتاج تجاري/إبداعي قصير (نسخة ب).",
+        "en": "Short creative editing cut (Version B)."
       }
     }
   ]

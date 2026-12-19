@@ -282,8 +282,9 @@ html[lang="en"] .hero-title {
 .work-header {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 20px;
   margin-bottom: 28px;
+  min-width: 0;
 }
 
 .section-title {
@@ -300,10 +301,17 @@ html[lang="en"] .hero-title {
 
 .filter-bar {
   display: flex;
+  flex-wrap: nowrap;
   align-items: center;
   gap: 8px;
+  width: 100%;
+  max-width: 100%;
   overflow-x: auto;
-  padding-bottom: 4px;
+  overflow-y: hidden;
+  padding-block: 2px 6px;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
   scrollbar-width: none;
 }
 
@@ -311,19 +319,30 @@ html[lang="en"] .hero-title {
   display: none;
 }
 
+@media (min-width: 768px) {
+  .filter-bar {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    gap: 10px;
+    padding-block: 2px 4px;
+  }
+}
+
 .filter-pill {
   flex: 0 0 auto;
+  scroll-snap-align: start;
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 9px 16px;
+  gap: 7px;
+  padding: 8px 15px;
   border-radius: 999px;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
   color: var(--text-secondary);
-  font-size: 0.88rem;
+  font-size: 0.87rem;
   font-weight: 500;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
 .filter-pill:hover {
@@ -498,13 +517,15 @@ html[lang="en"] .hero-title {
 }
 
 .grid-status {
-  padding: 40px 20px;
+  padding: 56px 24px;
   text-align: center;
   border-radius: var(--radius-lg);
-  background: var(--bg-elevated);
+  background: linear-gradient(180deg, rgba(17, 19, 24, 0.9) 0%, rgba(13, 15, 20, 0.95) 100%);
   border: 1px dashed var(--border-strong);
   color: var(--text-secondary);
-  font-size: 0.95rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.6;
 }
 
 /* Contact Section */
@@ -868,6 +889,10 @@ html[lang="en"] .hero-title {
   .modal-details {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .modal-details.is-single {
+    grid-template-columns: 1fr;
+  }
 }
 
 .detail-block {
@@ -875,6 +900,10 @@ html[lang="en"] .hero-title {
   border-radius: var(--radius-md);
   background: var(--bg-surface);
   border: 1px solid var(--border);
+}
+
+.detail-block[hidden] {
+  display: none;
 }
 
 .detail-label {

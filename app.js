@@ -29,15 +29,18 @@
       whatsappLabel: 'واتساب مباشر',
       emailLabel: 'البريد الإلكتروني',
       linkedinLabel: 'لينكدإن',
+      facebookLabel: 'فيسبوك',
+      instagramLabel: 'إنستجرام',
       copyBtn: 'نسخ',
       copiedBtn: 'تم النسخ ✓',
       footerCopy: '© 2026 مصطفى أحمد محمد الزغبي. جميع الحقوق محفوظة.',
       backToTop: 'العودة للأعلى ↑',
       openOnYoutube: 'فتح على يوتيوب',
       roleHeading: 'دوري في العمل',
+      overviewHeading: 'وصف العمل',
       resultHeading: 'النتيجة',
       closeAria: 'إغلاق نافذة الفيديو',
-      emptyFilter: 'لا توجد مشاريع ضمن هذه الفئة حالياً.',
+      emptyFilter: 'قريباً سيتم إضافة أعمال في هذه الفئة',
       loadError: 'تعذر تحميل قائمة المشاريع. عند التشغيل محلياً، افتح الموقع عبر خادم محلي (مثل npx serve) أو Live Server.',
       videoFallback: 'معاينة الفيديو غير متاحة حالياً.'
     },
@@ -65,18 +68,36 @@
       whatsappLabel: 'Direct WhatsApp',
       emailLabel: 'Email',
       linkedinLabel: 'LinkedIn',
+      facebookLabel: 'Facebook',
+      instagramLabel: 'Instagram',
       copyBtn: 'Copy',
       copiedBtn: 'Copied ✓',
       footerCopy: '© 2026 Mostafa Elzoghbi. All rights reserved.',
       backToTop: 'Back to top ↑',
       openOnYoutube: 'Open on YouTube',
       roleHeading: 'My Role',
+      overviewHeading: 'Project Overview',
       resultHeading: 'Result',
       closeAria: 'Close video modal',
-      emptyFilter: 'No projects found in this category yet.',
+      emptyFilter: 'Projects in this category coming soon',
       loadError: 'Unable to load projects.json. When running locally, serve the folder over HTTP (e.g. npx serve or Live Server).',
       videoFallback: 'Video preview unavailable.'
     }
+  };
+
+  var CATEGORY_I18N = {
+    'all': { ar: 'الكل', en: 'All' },
+    'editing': { ar: 'مونتاج', en: 'Editing' },
+    'color-grading': { ar: 'تلوين', en: 'Color Grading' },
+    'reels-ads': { ar: 'ريلز وإعلانات', en: 'Reels & Ads' },
+    'commercial': { ar: 'تجاري', en: 'Commercial' },
+    'real-estate': { ar: 'عقاري', en: 'Real Estate' },
+    'construction': { ar: 'بناء', en: 'Construction' },
+    'medical': { ar: 'طبي', en: 'Medical' },
+    'motion-graphics': { ar: 'موشن جرافيك', en: 'Motion Graphics' },
+    'logo-animation': { ar: 'لوجو أنيميشن', en: 'Logo Animation' },
+    'short-films': { ar: 'أفلام قصيرة', en: 'Short Films' },
+    'podcast': { ar: 'بودكاست', en: 'Podcast' }
   };
 
   var state = {
@@ -167,23 +188,49 @@
   function buildThumbnailUrl(project, videoId) {
     if (project.thumbnail) return project.thumbnail;
     if (!videoId) return '';
-    return 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/hqdefault.jpg';
+    return 'https://img.youtube.com/vi/' + encodeURIComponent(videoId) + '/hqdefault.jpg';
   }
 
   function getProjectCategories(project) {
-    if (Array.isArray(project.categories)) return project.categories;
-    if (project.category) return [project.category];
-    return [];
+    var raw = Array.isArray(project.categories)
+      ? project.categories
+      : (project.category ? [project.category] : []);
+    var seen = {};
+    var unique = [];
+    for (var i = 0; i < raw.length; i++) {
+      var id = typeof raw[i] === 'string' ? raw[i].trim() : '';
+      if (id && !seen[id]) {
+        seen[id] = true;
+        unique.push(id);
+      }
+    }
+    return unique;
+  }
+
+  function resolveCategoryLabel(category) {
+    if (!category) return '';
+    var id = typeof category === 'string' ? category : category.id;
+    if (typeof category === 'object' && category.label) {
+      var localized = localizeValue(category.label);
+      if (localized) return localized;
+    }
+    if (id && CATEGORY_I18N[id]) {
+      return CATEGORY_I18N[id][state.lang] || CATEGORY_I18N[id].en || id;
+    }
+    return id || '';
   }
 
   function resolveTypeLabel(project) {
     if (project.typeLabel) return localizeValue(project.typeLabel);
     var catIds = getProjectCategories(project);
     if (catIds.length === 0) return '';
-    var match = state.categories.find(function (c) {
-      return c.id === catIds[0];
-    });
-    return match ? localizeValue(match.label) : catIds[0];
+    var labels = catIds.map(function (catId) {
+      var match = state.categories.find(function (c) {
+        return c.id === catId;
+      });
+      return resolveCategoryLabel(match || catId);
+    }).filter(Boolean);
+    return labels.join(' · ');
   }
 
   function applyTranslations() {
@@ -228,7 +275,7 @@
       btn.setAttribute('aria-selected', state.activeCategory === category.id ? 'true' : 'false');
 
       var labelSpan = document.createElement('span');
-      labelSpan.textContent = localizeValue(category.label);
+      labelSpan.textContent = resolveCategoryLabel(category);
 
       var countSpan = document.createElement('span');
       countSpan.className = 'filter-count';
@@ -285,6 +332,11 @@
       img.decoding = 'async';
 
       img.addEventListener('error', function () {
+        if (videoId && !img.dataset.fallbackTried) {
+          img.dataset.fallbackTried = '1';
+          img.src = 'https://img.youtube.com/vi/' + encodeURIComponent(videoId) + '/mqdefault.jpg';
+          return;
+        }
         img.remove();
         var fallback = document.createElement('div');
         fallback.className = 'card-thumb-fallback';
@@ -379,8 +431,33 @@
     dom.modalCategory.textContent = typeText;
     dom.modalDuration.textContent = project.duration || '';
     dom.modalDuration.hidden = !project.duration;
-    dom.modalRole.textContent = localizeValue(project.role);
-    dom.modalResult.textContent = localizeValue(project.result);
+    var primaryText = localizeValue(project.role || project.description);
+    var resultText = localizeValue(project.result);
+    var roleBlock = dom.modalRole.closest('.detail-block');
+    var resultBlock = dom.modalResult.closest('.detail-block');
+    var detailsGrid = dom.modalRole.closest('.modal-details');
+    var roleLabelEl = roleBlock ? roleBlock.querySelector('.detail-label') : null;
+
+    if (roleLabelEl) {
+      roleLabelEl.textContent = project.role ? t('roleHeading') : t('overviewHeading');
+    }
+
+    dom.modalRole.textContent = primaryText;
+    if (roleBlock) {
+      roleBlock.hidden = !primaryText;
+    }
+
+    dom.modalResult.textContent = resultText;
+    if (resultBlock) {
+      resultBlock.hidden = !resultText;
+    }
+
+    if (detailsGrid) {
+      var visibleCount = (primaryText ? 1 : 0) + (resultText ? 1 : 0);
+      detailsGrid.classList.toggle('is-single', visibleCount <= 1);
+      detailsGrid.hidden = visibleCount === 0;
+    }
+
     dom.modalYtFallback.href = directYoutubeUrl;
 
     dom.modalPlayerWrap.innerHTML = '';
@@ -478,7 +555,20 @@
         return response.json();
       })
       .then(function (data) {
-        state.categories = Array.isArray(data.categories) ? data.categories : [];
+        var rawCategories = Array.isArray(data.categories) ? data.categories : [];
+        var seenIds = {};
+        state.categories = [];
+        for (var i = 0; i < rawCategories.length; i++) {
+          var cat = rawCategories[i];
+          if (cat && cat.id && !seenIds[cat.id]) {
+            seenIds[cat.id] = true;
+            state.categories.push(cat);
+          }
+        }
+        if (!seenIds.all) {
+          state.categories.unshift({ id: 'all', label: CATEGORY_I18N.all });
+        }
+
         state.projects = Array.isArray(data.projects) ? data.projects : [];
 
         var hasActiveCategory = state.categories.some(function (cat) {
