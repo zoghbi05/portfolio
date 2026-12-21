@@ -120,6 +120,7 @@
     modalPlayerWrap: document.getElementById('modal-player-wrap'),
     modalTitle: document.getElementById('modal-title'),
     modalCategory: document.getElementById('modal-category'),
+    modalAspect: document.getElementById('modal-aspect'),
     modalDuration: document.getElementById('modal-duration'),
     modalRole: document.getElementById('modal-role'),
     modalResult: document.getElementById('modal-result'),
@@ -310,7 +311,7 @@
   }
 
   function createProjectCard(project) {
-    var videoId = extractYouTubeId(project.youtubeUrl);
+    var videoId = project.videoId || extractYouTubeId(project.youtubeUrl);
     var thumbUrl = buildThumbnailUrl(project, videoId);
     var titleText = localizeValue(project.title);
     var typeText = resolveTypeLabel(project);
@@ -359,6 +360,14 @@
     playCircle.appendChild(createPlayIcon());
     overlay.appendChild(playCircle);
     thumbWrap.appendChild(overlay);
+
+    if (project.aspectRatio) {
+      var aspectBadge = document.createElement('span');
+      aspectBadge.className = 'card-aspect';
+      aspectBadge.dir = 'ltr';
+      aspectBadge.textContent = project.aspectRatio;
+      thumbWrap.appendChild(aspectBadge);
+    }
 
     if (project.duration) {
       var durationBadge = document.createElement('span');
@@ -422,13 +431,17 @@
   function openModal(project, triggerEl) {
     state.lastFocusedTrigger = triggerEl || document.activeElement;
 
-    var videoId = extractYouTubeId(project.youtubeUrl);
+    var videoId = project.videoId || extractYouTubeId(project.youtubeUrl);
     var titleText = localizeValue(project.title);
     var typeText = resolveTypeLabel(project);
-    var directYoutubeUrl = project.youtubeUrl || (videoId ? 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId) : '#');
+    var directYoutubeUrl = project.watchUrl || (videoId ? 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId) : (project.youtubeUrl || '#'));
 
     dom.modalTitle.textContent = titleText;
     dom.modalCategory.textContent = typeText;
+    if (dom.modalAspect) {
+      dom.modalAspect.textContent = project.aspectRatio || '';
+      dom.modalAspect.hidden = !project.aspectRatio;
+    }
     dom.modalDuration.textContent = project.duration || '';
     dom.modalDuration.hidden = !project.duration;
     var primaryText = localizeValue(project.role || project.description);

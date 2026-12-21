@@ -467,10 +467,10 @@ html[lang="en"] .hero-title {
   color: #090a0d;
 }
 
-.card-duration {
+.card-duration,
+.card-aspect {
   position: absolute;
   bottom: 10px;
-  inset-inline-end: 10px;
   padding: 3px 8px;
   border-radius: 6px;
   background: rgba(9, 10, 13, 0.84);
@@ -480,6 +480,15 @@ html[lang="en"] .hero-title {
   font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.02em;
+}
+
+.card-duration {
+  inset-inline-end: 10px;
+}
+
+.card-aspect {
+  inset-inline-start: 10px;
+  color: var(--text-secondary);
 }
 
 .card-body {
@@ -500,12 +509,14 @@ html[lang="en"] .hero-title {
 .card-type {
   display: inline-flex;
   align-items: center;
+  max-width: 100%;
   padding: 3px 10px;
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--accent);
   font-size: 0.76rem;
   font-weight: 600;
+  line-height: 1.4;
 }
 
 .card-title {
